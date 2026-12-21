@@ -36,7 +36,7 @@ Currently at **Logipod**, previously at **Kazam EV Tech** and **Cognizant**.
 - ⚙️ Worked with payment systems, webhooks, authentication and third-party integrations
 - 🧠 Solved **500+ DSA problems** primarily in C++
 - 🌱 Exploring distributed systems, software architecture and AI agents
-- ☕ Outside engineering — geopolitics, writing, music and chai
+- ☕ Outside engineering: geopolitics, writing, music and chai
 
 ## 🛠️ Tech Stack
 
