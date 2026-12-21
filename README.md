@@ -38,14 +38,6 @@ Currently at **Logipod**, previously at **Kazam EV Tech** and **Cognizant**.
 - 🌱 Exploring distributed systems, software architecture and AI agents
 - ☕ Outside engineering — geopolitics, writing, music and chai
 
-## 🚀 Selected Projects
-
-| Project | Description | Stack |
-| :--- | :--- | :--- |
-| [**Hermes AI ↗**](https://github.com/AtulMishra1211/Hermes-AI) | Multi-agent decision support system combining LLM orchestration with deterministic computation | Python, PostgreSQL, LLMs |
-| [**Object Detection ↗**](https://github.com/AtulMishra1211/Real-Time-Object-Detection-and-Classification) | Real-time object detection and tracking with embedded hardware integration | Python, YOLO, OpenCV, ESP32 |
-| [**SaaS Landing Page ↗**](https://github.com/AtulMishra1211/SaasLandingPage-Animated) | Responsive web experience with animations and reusable components | Next.js, TypeScript, Tailwind |
-
 ## 🛠️ Tech Stack
 
 <table>
